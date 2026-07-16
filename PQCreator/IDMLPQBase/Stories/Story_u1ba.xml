@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<idPkg:Story xmlns:idPkg="http://ns.adobe.com/AdobeInDesign/idml/1.0/packaging" DOMVersion="21.2">
+	<Story Self="u1ba" UserText="true" IsEndnoteStory="false" AppliedTOCStyle="n" TrackChanges="false" StoryTitle="$ID/" AppliedNamedGrid="n">
+		<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="12" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection" />
+		<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Justification="CenterAlign">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/SALMI" FontStyle="Regular" PointSize="9">
+				<Properties>
+					<Leading type="unit">10</Leading>
+				</Properties>
+				<Content>editoriale</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="9">
+				<Properties>
+					<Leading type="unit">10</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Justification="LeftJustified">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="14">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Justification="CenterAlign">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="14">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Diciamo “sì” senza condizioni </Content>
+				<Br />
+				<Content>e saremo beati</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10">
+				<Properties>
+					<Leading type="unit">15</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Justification="LeftJustified">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" FirstLineIndent="8.503937007874017" Justification="LeftJustified">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Entriamo nel mese di maggio insieme a Giuseppe e Maria e ai loro “sì” che ci mostrano come introdurci nel cuore di Gesù. Il mese si apre con la memoria di San Giuseppe lavoratore (il 1° maggio) e per tutto il mese siamo accompagnati dalle festività mariane: l’8 maggio festa della Beata Vergine Maria di Pompei, il 13 maggio la memoria della prima apparizione ai pastorelli di Fatima, il 24 maggio la festa di Maria Ausiliatrice, tanto cara alla Famiglia Salesiana, e il giorno seguente festeggeremo Maria madre della Chiesa (25 maggio), infine il mese si chiude con la festa liturgica della Visitazione della Beata Vergine Maria, domenica 31 maggio. Il sì di Maria e il sì di Giuseppe hanno reso possibile l’incarnazione di Gesù, vero Dio, e la sua crescita in famiglia come vero uomo. Lasciamoci accompagnare da Giuseppe, che ci mostra nel silenzio come essere uomini e donne di fede e da Maria che ci permette di entrare in una relazione con Gesù che va oltre la comprensione razionale e si apre ad un mistero da «custodire nel cuore». </Content>
+				<Br />
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Lunedì 4 maggio faremo memoria della Beata Sandra Sabattini</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>: anche in lei era forte il desiderio che tutti fossimo santi e avessimo Dio come nostro unico bene. Questa giovane compagna di viaggio testimonia che davvero il cuore dei giovani batte per Cristo e che davvero possiamo essere beati anche noi se lasciamo che il Signore operi in noi la conversione del nostro cuore. «Chiediamo sempre al Signore che ci converta davvero a questa realtà: essere con il Signore che crea su questa terra la presenza pura ad ogni persona; è questa presenza a Dio che ti fa fratello e sorella universale; è questa presenza a Dio che ti fa il dono della vocazione che hai ricevuto» (commento di don Oreste al Vangelo di lunedì 4 maggio).</Content>
+				<Br />
+				<Content>Il tempo di Pasqua non è ancora terminato, la liturgia ci fa assaporare i passi della Chiesa primitiva attraverso la lettura del libro degli Atti degli Apostoli. I discepoli di Gesù godono della presenza del Signore che li istruisce e che rimane in comunione con loro: «Non voi avete scelto me, ma io ho scelto voi e vi ho costituiti perché andiate e portiate frutto e il vostro frutto rimanga. Questo vi comando: che vi amiate gli uni gli altri» (Gv 15, 16-17). Questa è la scommessa, rimanere nell’amore di Dio e amarci gli uni gli altri, solo così possiamo disarmare ogni tipo di conflitto, sia in famiglia che fra nazioni. </Content>
+				<Br />
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Domenica 17 maggio celebreremo l’Ascensione del Signore</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>: non rimaniamo anche noi come i discepoli ad osservare il cielo, ma preghiamo e invochiamo lo Spirito Santo che scenda su di noi e ci permetta di essere lievito per tutta l’umanità, perché Gesù è con noi e noi siamo in Lui: «Ed ecco, io sono con voi tutti i giorni, fino alla fine del mondo» (Mt 28, 20). Il tempo di Pasqua terminerà il 24 maggio, domenica di Pentecoste: «Vieni, Santo Spirito, riempi i cuori dei tuoi fedeli e accendi in essi il fuoco del tuo amore». Anche tutti noi nel Battesimo abbiamo ricevuto il dono dello Spirito Santo, ma poi il difficile è vivere da santi, abbandoniamoci all’amore gratuito e disinteressato e tutto si semplificherà! </Content>
+				<Br />
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Il mese di giugno si apre con la domenica del </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold Italic" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Corpus Domini</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>, Corpo e Sangue di Cristo (domenica 7 giugno). Come ci ha ricordato Papa Leone XIV: «Quando ci nutriamo di Gesù, pane vivo e vero, viviamo per lui. L’Eucaristia è la presenza vera, reale e sostanziale del Salvatore che trasforma il pane in sé, per trasformare noi in lui» (Omelia di Papa Leone XIV del 22 giugno 2025). Non abbandoniamo l’Eucarestia domenicale, solo così facciamo comunione fra fratelli e sorelle e diventiamo capaci di amare veramente.</Content>
+				<Br />
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Domenica 28 giugno, ultima domenica del mese, sarà la Giornata per la carità del Papa</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" HorizontalScale="102">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>, nel Vangelo di San Matteo ascolteremo Gesù che ci dice: «Chi avrà tenuto per sé la propria vita, la perderà, e chi avrà perduto la propria vita per causa mia, la troverà» (Mt 10, 39). Quando diciamo il nostro sì al Signore senza porre condizioni, quando lasciamo andare tutto senza trattenere nulla, Cristo diventa il centro della nostra vita e ci mostra il cammino passo a passo: abbandoniamoci a lui ogni giorno accompagnati da Pane Quotidiano. Buona preghiera!</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" FirstLineIndent="8.503937007874017" Justification="RightAlign">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" Capitalization="SmallCaps">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>	Matteo Fadda</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>   </Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Justification="RightAlign">
+			<Properties>
+				<TabList type="list">
+					<ListItem type="record">
+						<Alignment type="enumeration">CenterAlign</Alignment>
+						<AlignmentCharacter type="string">.</AlignmentCharacter>
+						<Leader type="string"></Leader>
+						<Position type="unit">142</Position>
+					</ListItem>
+				</TabList>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" Capitalization="SmallCaps">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>	</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" Capitalization="SmallCaps" ParagraphBreakType="NextColumn">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Justification="CenterAlign">
+			<Properties>
+				<TabList type="list">
+					<ListItem type="record">
+						<Alignment type="enumeration">CenterAlign</Alignment>
+						<AlignmentCharacter type="string">.</AlignmentCharacter>
+						<Leader type="string"></Leader>
+						<Position type="unit">142</Position>
+					</ListItem>
+				</TabList>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/SALMI" FontStyle="Regular" PointSize="9">
+				<Properties>
+					<Leading type="unit">10</Leading>
+				</Properties>
+				<Content>INTRODUZIONE ALLA PAROLA</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="9">
+				<Properties>
+					<Leading type="unit">10</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Justification="LeftJustified">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="14">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Justification="CenterAlign">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="14">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Inviati a vivere nell’amore</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Bold" PointSize="14">
+				<Properties>
+					<Leading type="unit">16</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10">
+				<Properties>
+					<Leading type="unit">12</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" FirstLineIndent="8.503937007874017" Justification="LeftJustified">
+			<Properties>
+				<TabList type="list">
+					<ListItem type="record">
+						<Alignment type="enumeration">CenterAlign</Alignment>
+						<AlignmentCharacter type="string">.</AlignmentCharacter>
+						<Leader type="string"></Leader>
+						<Position type="unit">124</Position>
+					</ListItem>
+				</TabList>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Questo numero di </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Italic" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Pane Quotidiano</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content> ci accompagna con la Parola di Dio lungo un tratto decisivo dell’anno liturgico: dal compimento del tempo pasquale alla soglia dell’estate, quando la fede è chiamata a diventare sguardo pasquale, scelta gioiosa e servizio missionario.</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/Normal" SpaceAfter="0" Justification="LeftJustified">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Bold" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Nel mese di maggio le letture bibliche ci conducono al culmine della Pasqua</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content> attraverso i misteri dell’Ascensione e della Pentecoste. L’Ascensione non è un congedo, ma l’inizio di una presenza nuova: Cristo glorificato affida alla Chiesa una missione concreta, perché la speranza non resti un sentimento privato ma diventi testimonianza. In questo orizzonte, l’attesa non è passività: è vigilanza operosa, capacità di leggere la storia e di stare accanto alle persone con fedeltà. La Pentecoste, poi, rivela il volto di una comunità che nasce dallo Spirito: lo Spirito illumina la Parola, scioglie le paure, unifica senza appiattire, apre alla missione. Così don Oreste spiega il miracolo delle lingue: </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0" AppliedLanguage="$ID/Arabic">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>«</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Ci sarà sempre una lingua comune e universale comprensibile da tutti ed è la lingua dello Spirito Santo, cioè la lingua dell’amore. L’amore viene capito da tutti e viene interpretato con esattezza da tutti, in qualsiasi parte del cielo e della terra</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0" AppliedLanguage="$ID/Arabic">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>»</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>. Il cammino pasquale giunge così al suo compimento: non in una conclusione, ma nell’invio a vivere l’amore.</Content>
+				<Br />
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Bold" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Maggio, inoltre, la tradizione lo riconosce come mese dedicato alla preghiera mariana.</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content> Maria accompagna la Chiesa nel passaggio dall’Ascensione alla Pentecoste: custodisce, intercede, raduna. Come ha affermato San Paolo VI, la Chiesa </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0" AppliedLanguage="$ID/Arabic">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>«</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>ravvisa nella cooperatrice del Redentore, ormai pienamente partecipe dei frutti del mistero pasquale, il compimento profetico del suo stesso avvenire, fino al giorno in cui, purificata da ogni ruga e da ogni macchia (cfr Ef 5,27), diverrà come una sposa ornata per lo sposo, Gesù Cristo (cfr Ap 21,2)</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0" AppliedLanguage="$ID/Arabic">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>»</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content> (</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Italic" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Marialis cultus</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>, 2 febbraio 1974, n. 22). In Maria, dunque, non contempliamo un modello distante, ma un segno che orienta: una fede semplice, radicata nell’ascolto, capace di affidamento. Per questo il mese di maggio può unire la meditazione dei misteri dell’Ascensione e della Pentecoste all’ascolto quotidiano della Parola e alla semplicità del Rosario: una preghiera che educa il cuore, dilata lo sguardo e accompagna la vita concreta.</Content>
+				<Br />
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Bold" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Nel mese di giugno la liturgia ci invita all’ordinarietà mettendo in risalto l’importanza della celebrazione eucaristica</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>, specialmente nella festa del </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Italic" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Corpus Domini</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>. L’Eucaristia ci aiuta a riconoscere la presenza del Signore non solo sull’altare, ma anche nelle tante persone povere e sofferenti. Il “corpo di Cristo” che adoriamo diventa il “corpo di Cristo” che incontriamo: nelle fragilità, nelle periferie, nelle solitudini, nelle ferite che chiedono vicinanza. La festa della Santissima Trinità orienta poi il nostro sguardo al mistero stesso di Dio, comunione nell’Amore: non un’idea astratta, ma la sorgente della nostra fraternità. Se Dio è comunione, anche la Chiesa è chiamata a vivere relazioni riconciliate, a costruire unità, a scegliere la carità come stile.</Content>
+				<Br />
+				<Content>Un’occasione particolare ci viene offerta dalla solennità del Sacro Cuore di Gesù, che ancora una volta ci introduce nell’amore senza limiti di Cristo: rivelazione di un Dio ricco di misericordia verso di noi, uomini e donne fragili ma custoditi nel cuore di Gesù. È un invito a lasciarci amare e a diventare capaci di misericordia: accoglienti, perseveranti, concreti. Infine, il 29 giugno, nella solennità dei Santi Pietro e Paolo, la Parola di Dio ci spinge a rivolgere lo sguardo a queste due colonne della Chiesa e al successore di Pietro, chiamato a presiedere nella carità tutte le chiese. Pietro </Content>
+				<Content>e Paolo ci ricordano che la santità non è perfezione senza crepe, ma fedeltà rialzata, coraggio rinnovato, missione condivisa.</Content>
+				<Br />
+				<Content>Così, tra maggio e giugno, </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Italic" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>Pane Quotidiano</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Giornata mondiale" FontStyle="Regular" Tracking="0">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content> ci propone un percorso unitario: dalla Pasqua alla missione, da Maria alla Chiesa, dall’Eucaristia alla carità, dalla comunione trinitaria alla misericordia del Cuore di Gesù, fino alla testimonianza apostolica. Un cammino di Parola che diventa vita, accompagnati dalla testimonianza di don Oreste Benzi.</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" FirstLineIndent="8.503937007874017" Justification="LeftJustified">
+			<Properties>
+				<TabList type="list">
+					<ListItem type="record">
+						<Alignment type="enumeration">CenterAlign</Alignment>
+						<AlignmentCharacter type="string">.</AlignmentCharacter>
+						<Leader type="string"></Leader>
+						<Position type="unit">159</Position>
+					</ListItem>
+				</TabList>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" PointSize="10" Capitalization="SmallCaps">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>	Mons. Giuliano Brugnotto</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FontStyle="Italic" PointSize="10">
+				<Properties>
+					<Leading type="unit">13</Leading>
+					<AppliedFont type="string">Palatino</AppliedFont>
+				</Properties>
+				<Content>	Vescovo di Vicenza</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+	</Story>
+</idPkg:Story>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<idPkg:Story xmlns:idPkg="http://ns.adobe.com/AdobeInDesign/idml/1.0/packaging" DOMVersion="21.2">
+	<Story Self="u2d85" UserText="true" IsEndnoteStory="false" AppliedTOCStyle="n" TrackChanges="false" StoryTitle="$ID/" AppliedNamedGrid="n">
+		<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="12" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection" />
+		<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Hyphenation="false" HyphenationZone="7.086614173228347" RuleAboveLineWeight="0.5" RuleBelowLineWeight="0.5" SplitColumnInsideGutter="3" ParagraphBorderTopLeftCornerRadius="0.5" ParagraphBorderTopRightCornerRadius="0.5" ParagraphBorderBottomLeftCornerRadius="0.5" ParagraphBorderBottomRightCornerRadius="0.5" ParagraphShadingTopLeftCornerRadius="0.5" ParagraphShadingTopRightCornerRadius="0.5" ParagraphShadingBottomLeftCornerRadius="0.5" ParagraphShadingBottomRightCornerRadius="0.5" ParagraphBorderTopLineWeight="0.5" ParagraphBorderBottomLineWeight="0.5" ParagraphBorderLeftLineWeight="0.5" ParagraphBorderRightLineWeight="0.5">
+			<Properties>
+				<ParagraphShadingColor type="object">Color/Nero - Copia 2</ParagraphShadingColor>
+				<ParagraphBorderGapColor type="object">Swatch/None</ParagraphBorderGapColor>
+				<SameParaStyleSpacing type="unit">-0.5</SameParaStyleSpacing>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" StrokeWeight="0.5" Capitalization="AllCaps" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Content>Per info e ordini:  </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" StrokeWeight="0.5" KerningValue="0" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Content>0442</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" StrokeWeight="0.5" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Content> 25132</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" HorizontalScale="85" StrokeWeight="0.5" KerningValue="0" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Content>semprecommunity@apg23.org</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" HorizontalScale="85" StrokeWeight="0.5" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Content>  </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" HorizontalScale="85" StrokeWeight="0.5" KerningValue="0" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Content>• </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" HorizontalScale="85" StrokeWeight="0.5" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Content> shop on line: </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" HorizontalScale="85" StrokeWeight="0.5" KerningValue="0" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Content>editoresempre.apg23.org</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]" FillColor="Color/Paper" FontStyle="Bold" PointSize="8" StrokeWeight="0.5" KerningValue="0" MiterLimit="2" RubyFontSize="-0.5" KentenFontSize="-0.5">
+				<Properties>
+					<Leading type="unit">9</Leading>
+					<AppliedFont type="string">Avenir Next</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+	</Story>
+</idPkg:Story>

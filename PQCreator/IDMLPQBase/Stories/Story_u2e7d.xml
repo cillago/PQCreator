@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<idPkg:Story xmlns:idPkg="http://ns.adobe.com/AdobeInDesign/idml/1.0/packaging" DOMVersion="21.2">
+	<Story Self="u2e7d" UserText="true" IsEndnoteStory="false" AppliedTOCStyle="n" TrackChanges="false" StoryTitle="$ID/" AppliedNamedGrid="n">
+		<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="12" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection" />
+		<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/Lettera" HyphenationZone="9.166381376241015" RuleAboveLineWeight="0.6467391304347827" RuleBelowLineWeight="0.6467391304347827" DropcapDetail="1" SplitColumnInsideGutter="3.880434782608696" ParagraphShadingTint="20" TreatIdeographicSpaceAsSpace="true" ParagraphBorderTopLeftCornerRadius="0.6467391304347827" ParagraphBorderTopRightCornerRadius="0.6467391304347827" ParagraphBorderBottomLeftCornerRadius="0.6467391304347827" ParagraphBorderBottomRightCornerRadius="0.6467391304347827" ParagraphShadingTopLeftCornerRadius="0.6467391304347827" ParagraphShadingTopRightCornerRadius="0.6467391304347827" ParagraphShadingBottomLeftCornerRadius="0.6467391304347827" ParagraphShadingBottomRightCornerRadius="0.6467391304347827" ParagraphBorderTopLineWeight="0.6467391304347827" ParagraphBorderBottomLineWeight="0.6467391304347827" ParagraphBorderLeftLineWeight="0.6467391304347827" ParagraphBorderRightLineWeight="0.6467391304347827">
+			<Properties>
+				<ParagraphBorderGapColor type="object">Swatch/None</ParagraphBorderGapColor>
+				<SameParaStyleSpacing type="unit">-0.5</SameParaStyleSpacing>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/NERETTO" FontStyle="Regular" PointSize="8" HorizontalScale="97" StrokeWeight="0.6467391304347827" Tracking="-4" MiterLimit="2.586956521739131" RubyFontSize="-0.6467391304347827" KentenFontSize="-0.6467391304347827" DiacriticPosition="OpentypePositionFromBaseline">
+				<Properties>
+					<Leading type="unit">9</Leading>
+				</Properties>
+				<Content>Un’appassionata rilettura del Vangelo di Marco, con gli occhi non dello studioso ma del contemplativo che si chiede: «Gesù, cosa hai provato quando ti sei trovato in questa situazione?». Pagina dopo pagina il lettore viene coinvolto in questo percorso, come se fosse lui stesso a chiedere a Gesù, vivo oggi, di aprirgli il suo cuore e di svelargli i suoi sentimenti.                                                                          </Content>
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+	</Story>
+</idPkg:Story>

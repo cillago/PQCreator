@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<idPkg:Story xmlns:idPkg="http://ns.adobe.com/AdobeInDesign/idml/1.0/packaging" DOMVersion="21.2">
+	<Story Self="u2f1f" UserText="true" IsEndnoteStory="false" AppliedTOCStyle="n" TrackChanges="false" StoryTitle="$ID/" AppliedNamedGrid="n">
+		<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="12" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection" />
+		<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/Lettera" HyphenationZone="8.8237129135778" RuleAboveLineWeight="0.6225619666802116" RuleBelowLineWeight="0.6225619666802116" Justification="LeftJustified" DropcapDetail="1" SplitColumnInsideGutter="3.7353718000812686" ParagraphShadingTint="20" TreatIdeographicSpaceAsSpace="true" ParagraphBorderTopLeftCornerRadius="0.6225619666802116" ParagraphBorderTopRightCornerRadius="0.6225619666802116" ParagraphBorderBottomLeftCornerRadius="0.6225619666802116" ParagraphBorderBottomRightCornerRadius="0.6225619666802116" ParagraphShadingTopLeftCornerRadius="0.6225619666802116" ParagraphShadingTopRightCornerRadius="0.6225619666802116" ParagraphShadingBottomLeftCornerRadius="0.6225619666802116" ParagraphShadingBottomRightCornerRadius="0.6225619666802116" ParagraphBorderTopLineWeight="0.6225619666802116" ParagraphBorderBottomLineWeight="0.6225619666802116" ParagraphBorderLeftLineWeight="0.6225619666802116" ParagraphBorderRightLineWeight="0.6225619666802116">
+			<Properties>
+				<ParagraphBorderGapColor type="object">Swatch/None</ParagraphBorderGapColor>
+				<SameParaStyleSpacing type="unit">-0.4813084112149534</SameParaStyleSpacing>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/NERETTO" FontStyle="SemiBold" StrokeWeight="0.6225619666802116" MiterLimit="2.4902478667208463" RubyFontSize="-0.6225619666802116" KentenFontSize="-0.6225619666802116" DiacriticPosition="OpentypePositionFromBaseline">
+				<Properties>
+					<Leading type="unit">9.164112149532713</Leading>
+					<AppliedFont type="string">New Spirit</AppliedFont>
+				</Properties>
+				<Content>Riccardo Ghinelli</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/NERETTO" FillColor="Color/c0m0y0k70" FontStyle="SemiBold" PointSize="14" StrokeWeight="0.6225619666802116" MiterLimit="2.4902478667208463" RubyFontSize="-0.6225619666802116" KentenFontSize="-0.6225619666802116" DiacriticPosition="OpentypePositionFromBaseline">
+				<Properties>
+					<Leading type="unit">17.182710280373833</Leading>
+					<AppliedFont type="string">New Spirit</AppliedFont>
+				</Properties>
+				<Content>Genesi di una rivoluzione </Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/Lettera" HyphenationZone="9.441372817528247" RuleAboveLineWeight="0.6661413043478265" RuleBelowLineWeight="0.6661413043478265" Justification="LeftJustified" DropcapDetail="1" SplitColumnInsideGutter="3.9968478260869578" ParagraphShadingTint="20" TreatIdeographicSpaceAsSpace="true" ParagraphBorderTopLeftCornerRadius="0.6661413043478265" ParagraphBorderTopRightCornerRadius="0.6661413043478265" ParagraphBorderBottomLeftCornerRadius="0.6661413043478265" ParagraphBorderBottomRightCornerRadius="0.6661413043478265" ParagraphShadingTopLeftCornerRadius="0.6661413043478265" ParagraphShadingTopRightCornerRadius="0.6661413043478265" ParagraphShadingBottomLeftCornerRadius="0.6661413043478265" ParagraphShadingBottomRightCornerRadius="0.6661413043478265" ParagraphBorderTopLineWeight="0.6661413043478265" ParagraphBorderBottomLineWeight="0.6661413043478265" ParagraphBorderLeftLineWeight="0.6661413043478265" ParagraphBorderRightLineWeight="0.6661413043478265">
+			<Properties>
+				<ParagraphBorderGapColor type="object">Swatch/None</ParagraphBorderGapColor>
+				<SameParaStyleSpacing type="unit">-0.5150000000000001</SameParaStyleSpacing>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/NERETTO" FontStyle="SemiBold" PointSize="8.56" StrokeWeight="0.6661413043478265" MiterLimit="2.664565217391306" RubyFontSize="-0.6661413043478265" KentenFontSize="-0.6661413043478265" DiacriticPosition="OpentypePositionFromBaseline">
+				<Properties>
+					<Leading type="unit">11.770000000000001</Leading>
+					<AppliedFont type="string">New Spirit</AppliedFont>
+				</Properties>
+				<Content>Don Benzi e la sua gente </Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+	</Story>
+</idPkg:Story>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<idPkg:Story xmlns:idPkg="http://ns.adobe.com/AdobeInDesign/idml/1.0/packaging" DOMVersion="21.2">
+	<Story Self="u2ad2" UserText="true" IsEndnoteStory="false" AppliedTOCStyle="n" TrackChanges="false" StoryTitle="$ID/" AppliedNamedGrid="n">
+		<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="12" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection" />
+		<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>S. Giustino; S. Procolo; S. Giovanni Scalabrini</Content>
+				<Br />
+				<Content>Ss. Marcellino e Pietro (mf); B. Joseph Thao Tien; S. Erasmo</Content>
+				<Br />
+				<Content>Ss. Carlo Lwanga e c. (m); S. Clotilde; S. Oliva</Content>
+				<Br />
+				<Content>S. Francesco Caracciolo; S. Quirino; S. Filippo Smaldone</Content>
+				<Br />
+				<Content>S. Bonifacio (m); S. Pietro Spanò; S. Franco</Content>
+				<Br />
+				<Content>S. Norberto; S. Claudio; B. Falcone</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Domeniche Grassetto">
+				<Content>SS. CORPO E SANGUE DI </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Domeniche Grassetto" Capitalization="AllCaps">
+				<Content>Gesù</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content> A; S. Colman</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5" HorizontalScale="98">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>S. Medardo;S. Maria Teresa Chiramel Mankidiyan; S. Fortunato</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>S. Efrem (m); B. Anna Maria Taigi; B. Luigi Boccardo</Content>
+				<Br />
+				<Content>S. Censurio; S. Landerico; B. Enrico da Bolzano</Content>
+				<Br />
+				<Content>S. Barnaba ap. (m); S. Paola Frassinetti</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/Domeniche Grassetto" Capitalization="AllCaps">
+				<Content>SACRATISSIMO Cuore di Gesù</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content> A (s); S. Onofrio</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Bold" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>Cuore Immacolato di Maria</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content> (m); S. Antonio di Padova </Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Bold" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>11ª DOMENICA T. O. </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>A; Ss. Valerio e Rufino; S. Metodio</Content>
+				<Br />
+				<Content>S. Vito; S. Germana Cousin; S. Bernardo da Mentone</Content>
+				<Br />
+				<Content>Ss. Quirico e Giulitta; B. Maria Teresa Scherer; S. Aureliano</Content>
+				<Br />
+				<Content>S. Raniero; Ss. Nicandro e Marciano; B. Paolo Burali</Content>
+				<Br />
+				<Content>S. Gregorio Barbarigo; S. Calogero; S. Leonzio</Content>
+				<Br />
+				<Content>S. Romualdo (mf); Ss. Gervasio e Protasio; S. Giuliana F.</Content>
+				<Br />
+				<Content>S. Gobano; S. Giovanni da Matera; B. Margherita Ebner</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Bold" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>12ª DOMENICA T. O. </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>A; S. Luigi Gonzaga; S. Rodolfo</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5" HorizontalScale="98" Tracking="-20">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>S. Paolino da Nola (mf); Ss. Giovanni Fisher e Tommaso Moro (mf)</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5" HorizontalScale="98">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>S. Lanfranco; S. Giuseppe Cafasso; B. Maria R. Cimatti</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Bold" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>Natività di S. Giovanni Battista</Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content> (s); S. Teodolfo</Content>
+				<Br />
+				<Content>S. Massimo; S. Prospero; S. Guglielmo di Montevergine</Content>
+				<Br />
+				<Content>Ss. Giovanni e Paolo; S. Vigilio; S. Josemaria Escrivà</Content>
+				<Br />
+				<Content>S. Cirillo di Alessandria (mf)B. Margherita Bays</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Bold" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>13ª DOMENICA T. O. </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>A;S. Ireneo; S. Paolo I</Content>
+				<Br />
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Bold" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>Ss. Pietro e Paolo ap. </Content>
+			</CharacterStyleRange>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/DIN" FontStyle="Medium" PointSize="8.5">
+				<Properties>
+					<Leading type="unit">10.5</Leading>
+					<AppliedFont type="string">Avenir Next Condensed</AppliedFont>
+				</Properties>
+				<Content>(s); B. Raimondo Lullo; S. Siro</Content>
+				<Br />
+				<Content>Ss. Primi martiri Chiesa Romana (mf); S. Marziale; S. Adolfo</Content>
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+	</Story>
+</idPkg:Story>

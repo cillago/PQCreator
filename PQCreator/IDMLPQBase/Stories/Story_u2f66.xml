@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<idPkg:Story xmlns:idPkg="http://ns.adobe.com/AdobeInDesign/idml/1.0/packaging" DOMVersion="21.2">
+	<Story Self="u2f66" UserText="true" IsEndnoteStory="false" AppliedTOCStyle="n" TrackChanges="false" StoryTitle="$ID/" AppliedNamedGrid="n">
+		<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="12" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection" />
+		<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/Lettera" HyphenationZone="9.166381376241015" RuleAboveLineWeight="0.6467391304347827" RuleBelowLineWeight="0.6467391304347827" DropcapDetail="1" SplitColumnInsideGutter="3.880434782608696" ParagraphShadingTint="20" TreatIdeographicSpaceAsSpace="true" ParagraphBorderTopLeftCornerRadius="0.6467391304347827" ParagraphBorderTopRightCornerRadius="0.6467391304347827" ParagraphBorderBottomLeftCornerRadius="0.6467391304347827" ParagraphBorderBottomRightCornerRadius="0.6467391304347827" ParagraphShadingTopLeftCornerRadius="0.6467391304347827" ParagraphShadingTopRightCornerRadius="0.6467391304347827" ParagraphShadingBottomLeftCornerRadius="0.6467391304347827" ParagraphShadingBottomRightCornerRadius="0.6467391304347827" ParagraphBorderTopLineWeight="0.6467391304347827" ParagraphBorderBottomLineWeight="0.6467391304347827" ParagraphBorderLeftLineWeight="0.6467391304347827" ParagraphBorderRightLineWeight="0.6467391304347827">
+			<Properties>
+				<ParagraphBorderGapColor type="object">Swatch/None</ParagraphBorderGapColor>
+				<SameParaStyleSpacing type="unit">-0.5</SameParaStyleSpacing>
+			</Properties>
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/NERETTO" FontStyle="Regular" PointSize="8" HorizontalScale="97" StrokeWeight="0.6467391304347827" Tracking="-4" MiterLimit="2.586956521739131" RubyFontSize="-0.6467391304347827" KentenFontSize="-0.6467391304347827" DiacriticPosition="OpentypePositionFromBaseline">
+				<Properties>
+					<Leading type="unit">9</Leading>
+				</Properties>
+				<Content>Riccardo Ghinelli, insegnante e fotografo, racconta la storia della Comunità Papa Giovanni XXIII, nata dall’opera di don Oreste Benzi. Questo sacerdote riminese ha ispirato molti giovani negli anni ‘60 con una visione che univa conversione personale e azione politica per combattere l’emarginazione. Ghinelli documenta la fase iniziale del movimento con dettagli inediti e fotografie, mostrando un’esperienza unica di rivoluzione sociale e spirituale </Content>
+				<Br />
+				<Content>che continua ancora oggi con la presenza in 42 Paesi.</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+	</Story>
+</idPkg:Story>
