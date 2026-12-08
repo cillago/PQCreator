@@ -141,7 +141,7 @@ namespace PQCreator
             //    }
             //}
             string dirSanti = tDirSanti.Text;
-            filesSanti = Directory.GetFiles(dirSanti, "*.doc*");
+            filesSanti = Directory.GetFiles(dirSanti, "*.doc*").OrderBy(f => f).ToArray();
             Word.Application word = new Word.Application();
             string problems = "";
             for (int i = 0; i < filesSanti.Length; i++)

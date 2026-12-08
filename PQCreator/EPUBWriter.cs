@@ -102,7 +102,7 @@ namespace PQCreator
 
                 //ciclo su tutti i santi creo indice e copio file da comprimere
                 int i = 0;
-                foreach (string f in Directory.GetFiles(dirSanti, "*.*"))
+                foreach (string f in Directory.GetFiles(dirSanti, "*.*").OrderBy(f => f))
                 {
                     i++;
                     FileInfo file = new FileInfo(f);
